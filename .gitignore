@@ -1,0 +1,55 @@
+# Allowlist: only the files named below are published. Everything else in this
+# folder (backups, device dumps, signing keys, firmware, Amazon apps, downloaded
+# wallpapers, other people's repositories, personal notes) stays on this Mac.
+
+/*
+!/.gitignore
+!/Fire-TV-Remote-Button-Map.md
+!/Live-TV-Remote-Shortcut.md
+!/Vendor_0171_Product_0425_Version_0060.kl
+
+!/Workspace/
+/Workspace/*
+!/Workspace/nyc-launcher/
+!/Workspace/live-tv-standalone/
+!/Workspace/settings-shortcut/
+!/Workspace/theme-library/
+!/Workspace/live-tv-button/
+/Workspace/live-tv-button/*
+!/Workspace/live-tv-button/redirect/
+!/Workspace/live-tv-button/native/
+/Workspace/live-tv-button/native/*
+!/Workspace/live-tv-button/native/*.kl
+!/Workspace/live-tv-button/native/*.swift
+
+# Never published, wherever they appear
+*.apk
+*.aab
+*.jks
+*.keystore
+*.pk8
+*.p12
+*.pem
+.env
+local.properties
+build/
+.gradle/
+.idea/
+*.log
+*.zip
+.DS_Store
+
+# Device test captures (screenshots of live TV, UI dumps, player logs)
+/Workspace/live-tv-standalone/*.png
+/Workspace/live-tv-standalone/*.xml
+/Workspace/live-tv-standalone/*.txt
+
+# Amazon artwork, or artwork whose source isn't recorded
+/Workspace/live-tv-button/redirect/app/src/main/res/drawable-nodpi/amazon_guide_tile.png
+/Workspace/nyc-launcher/app/src/main/res/drawable-nodpi/silk_banner_artwork.png
+
+# Wallpaper photos are downloaded, not ours to redistribute (CREDITS.md and configs stay)
+/Workspace/theme-library/**/*.jpg
+/Workspace/theme-library/**/*.jpeg
+/Workspace/theme-library/**/*.png
+/Workspace/theme-library/**/*.webp

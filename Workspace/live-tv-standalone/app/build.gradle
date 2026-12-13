@@ -1,0 +1,17 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'io.idiotbox'
+    compileSdk 34
+    defaultConfig {
+        applicationId 'local.jeff.livetv'
+        minSdk 26
+        targetSdk 33
+        versionCode 6
+        versionName '1.4.0'
+    }
+    buildTypes { release { signingConfig signingConfigs.debug } }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
