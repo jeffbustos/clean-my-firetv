@@ -4,9 +4,9 @@
 
 /*
 !/.gitignore
+!/.github/
 !/Fire-TV-Remote-Button-Map.md
 !/Live-TV-Remote-Shortcut.md
-!/Vendor_0171_Product_0425_Version_0060.kl
 
 !/Workspace/
 /Workspace/*
@@ -19,7 +19,6 @@
 !/Workspace/live-tv-button/redirect/
 !/Workspace/live-tv-button/native/
 /Workspace/live-tv-button/native/*
-!/Workspace/live-tv-button/native/*.kl
 !/Workspace/live-tv-button/native/*.swift
 
 # Never published, wherever they appear
@@ -44,9 +43,12 @@ build/
 /Workspace/live-tv-standalone/*.xml
 /Workspace/live-tv-standalone/*.txt
 
-# Amazon artwork, or artwork whose source isn't recorded
+# Amazon artwork. The launcher's Silk tile uses Amazon's wordmark: local debug and
+# release builds take it from these build-type folders, which override the neutral
+# placeholder in src/main that public copies build with.
 /Workspace/live-tv-button/redirect/app/src/main/res/drawable-nodpi/amazon_guide_tile.png
-/Workspace/nyc-launcher/app/src/main/res/drawable-nodpi/silk_banner_artwork.png
+/Workspace/nyc-launcher/app/src/debug/
+/Workspace/nyc-launcher/app/src/release/
 
 # Wallpaper photos are downloaded, not ours to redistribute (CREDITS.md and configs stay)
 /Workspace/theme-library/**/*.jpg
